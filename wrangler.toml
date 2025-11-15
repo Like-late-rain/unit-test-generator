@@ -1,0 +1,14 @@
+name = "unit-test-generator-api"
+main = "./worker/index.ts"
+compatibility_date = "2025-04-01"
+compatibility_flags = [
+  "nodejs_compat",
+  "nodejs_compat_populate_process_env"
+]
+
+[vars]
+NODE_ENV = "production"
+OPENAI_API_KEY = ""
+
+[observability.logs]
+enabled = false
